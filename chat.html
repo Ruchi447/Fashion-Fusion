@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Fusion - Online Shopping</title>
+    <style>
+        /* Basic styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0; /* Light gray background */
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #FFC0CB; /* Pink header background */
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: teal; /* Teal navigation background */
+            text-align: center;
+            padding: 10px 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .item {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 20px;
+            display: inline-block;
+            width: calc(33.33% - 40px);
+            margin-right: 20px;
+            vertical-align: top;
+        }
+        .item img {
+            max-width: 100%;
+            height: auto;
+        }
+        .item h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .item p {
+            font-size: 16px;
+        }
+        .item button {
+            background-color: teal;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 3px;
+        }
+        .item button:hover {
+            background-color: #006666;
+        }
+        .cart {
+            background-color: teal;
+            color: white;
+            padding: 10px 20px;
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            cursor: pointer;
+            border-top-left-radius: 10px;
+        }
+        .cart:hover {
+            background-color: #006666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Fashion Fusion</h1>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Blog</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="container">
+        <div class="item">
+            <img src="diwali2.jpg" alt="Item 1">
+            <h2>diwali</h2>
+            <p>Description of Item 1.</p>
+            <button onclick="addToCart('diwali')">Add to Cart</button>
+        </div>
+        <div class="item">
+            <img src="diwali3.jpg" alt="Item 2">
+            <h2>Item 2</h2>
+            <p>Description of Item 2.</p>
+            <button onclick="addToCart('item2')">Add to Cart</button>
+        </div>
+        <div class="item">
+            <img src="diwali4.jpg" alt="Item 3">
+            <h2>Item 3</h2>
+            <p>Description of Item 3.</p>
+            <button onclick="addToCart('item3')">Add to Cart</button>
+        </div>
+    </div>
+    <div class="cart" onclick="showCart()">
+        View Cart
+    </div>
+
+    <script>
+        let cart = [];
+
+        function addToCart(item) {
+            cart.push(item);
+            alert('Item added to cart!');
+        }
+
+        function showCart() {
+            if (cart.length === 0) {
+                alert('Your cart is empty.');
+            } else {
+                alert('Items in your cart: ' + cart.join(', '));
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+[
+    {
+        "id":1,
+        "name":"Colourful Funky Printed Shirt",
+        "price":299,
+        "image":"trend71.webp"
+    },
+    {
+        "id":2,
+        "name":"Funky Printed Shirt",
+        "price":199,
+        "image":"trend8.webp"
+    },
+    {
+        "id":3,
+        "name":"Eclectic Fusion Style",
+        "price":239,
+        "image":"trend9.webp"
+    },
+    {
+        "id":4,
+        "name":"Butterfly printed t-shirts",
+        "price":249,
+        "image":"cloth3.webp"
+    },
+    {
+        "id":5,
+        "name":"Floral Stitching Shirt",
+        "price":239,
+        "image":"cloth7.webp"
+    },
+    {
+        "id":6,
+        "name":"Contrast Colour Block Shirts",
+        "price":469,
+        "image":"img/products/f6.jpg"
+    },
+    {
+        "id":7,
+        "name":"Geometric Design T-Shirt",
+        "price":199,
+        "image":"cloth1.webp"
+    },
+    {
+        "id":8,
+        "name":"Tie-dye T-Shirts",
+        "price":149,
+        "image":"pro82.jpg"
+    },
+    {
+        "id":9,
+        "name":"Chicken Work Short Kurti",
+        "price":389,
+        "image":"trend4.webp"
+    },
+    {
+        "id":10,
+        "name":"Polyester Puff Sleeve Tops",
+        "price":339,
+        "image":"trend2.webp"
+    },
+    {
+        "id":11,
+        "name":"Trendy Top",
+        "price":459,
+        "image":"trend1.webp"
+    },
+    {
+        "id":12,
+        "name":"Rayon Printed Top",
+        "price":239,
+        "image":"trend11.webp"
+    },
+    {
+        "id":13,
+        "name":"Stylish Indigo Top",
+        "price":249,
+        "image":"trend5.webp"
+    },
+    {
+        "id":14,
+        "name":"Square Neckline Top",
+        "price":200,
+        "image":"trend6.webp"
+    },
+    {
+        "id":15,
+        "name":"Stylish Peplum Top",
+        "price":350,
+        "image":"trend12.webp"
+    }, 
+    {
+        "id":16,
+        "name":"Urbane Sensational Tops & Tunics",
+        "price":350,
+        "image":"trending13.webp"
+    } 
+]
